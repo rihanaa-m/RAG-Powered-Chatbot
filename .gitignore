@@ -1,5 +1,6 @@
 # Large data files
 complaints.csv
+data/filtered_complaints.csv
 
 # Python
 __pycache__/

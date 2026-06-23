@@ -1,0 +1,132 @@
+question,answer,sources,quality_score,comments
+What are common complaints about credit cards?,"Based on the retrieved complaint excerpts, here's what I found about 'What are common complaints about credit cards?':
+
+
+Complaints by product category:
+- Credit Card: 5 relevant excerpts
+
+
+Sample complaint excerpts:
+
+1. american express serve cards are prepaid cards treated as credit cards. in the meantime ruing credit worthiness while holding the consumers personal funds....
+
+2. note : grandpa sspacebarisbroke.facts : , calstatfor , ....","[{'chunk': 'american express serve cards are prepaid cards treated as credit cards. in the meantime ruing credit worthiness while holding the consumers personal funds.', 'metadata': {'complaint_id': 3532921, 'product': 'Credit Card', 'chunk_index': 0, 'total_chunks': 1}, 'score': 0.6722347736358643}, {'chunk': 'note : grandpa sspacebarisbroke.facts : , calstatfor , .', 'metadata': {'complaint_id': 2757009, 'product': 'Credit Card', 'chunk_index': 0, 'total_chunks': 1}, 'score': 1.0}]",3,TF-IDF based retrieval - relevance varies by query specificity
+How do customers feel about money transfer services?,"Based on the retrieved complaint excerpts, here's what I found about 'How do customers feel about money transfer services?':
+
+
+Complaints by product category:
+- Credit Card: 4 relevant excerpts
+- Money Transfer: 1 relevant excerpts
+
+
+Sample complaint excerpts:
+
+1. note : grandpa sspacebarisbroke.facts : , calstatfor , ....
+
+2. umer rights : 1. 15 u.s code 1642 2. 15 u.s code 1681m 3. 12 cfr 1002...","[{'chunk': 'note : grandpa sspacebarisbroke.facts : , calstatfor , .', 'metadata': {'complaint_id': 2757009, 'product': 'Credit Card', 'chunk_index': 0, 'total_chunks': 1}, 'score': 1.0}, {'chunk': 'umer rights : 1. 15 u.s code 1642 2. 15 u.s code 1681m 3. 12 cfr 1002', 'metadata': {'complaint_id': 5215829, 'product': 'Credit Card', 'chunk_index': 1, 'total_chunks': 2}, 'score': 1.0}]",3,TF-IDF based retrieval - relevance varies by query specificity
+What issues do people report with savings accounts?,"Based on the retrieved complaint excerpts, here's what I found about 'What issues do people report with savings accounts?':
+
+
+Complaints by product category:
+- Credit Card: 3 relevant excerpts
+- Savings Account: 2 relevant excerpts
+
+
+Sample complaint excerpts:
+
+1. note : grandpa sspacebarisbroke.facts : , calstatfor , ....
+
+2. umer rights : 1. 15 u.s code 1642 2. 15 u.s code 1681m 3. 12 cfr 1002...","[{'chunk': 'note : grandpa sspacebarisbroke.facts : , calstatfor , .', 'metadata': {'complaint_id': 2757009, 'product': 'Credit Card', 'chunk_index': 0, 'total_chunks': 1}, 'score': 1.0}, {'chunk': 'umer rights : 1. 15 u.s code 1642 2. 15 u.s code 1681m 3. 12 cfr 1002', 'metadata': {'complaint_id': 5215829, 'product': 'Credit Card', 'chunk_index': 1, 'total_chunks': 2}, 'score': 1.0}]",3,TF-IDF based retrieval - relevance varies by query specificity
+What are the main problems with personal loans?,"Based on the retrieved complaint excerpts, here's what I found about 'What are the main problems with personal loans?':
+
+
+Complaints by product category:
+- Savings Account: 1 relevant excerpts
+- Credit Card: 4 relevant excerpts
+
+
+Sample complaint excerpts:
+
+1. c and they told me they had no idea what the charges are and they are from chase. i went to chase bank and spoke to and he also could not tell me what the charges are and i was out of luck. there is almost 5000.00 in chargest that nobody can tell me what they are....
+
+2. note : grandpa sspacebarisbroke.facts : , calstatfor , ....","[{'chunk': 'c and they told me they had no idea what the charges are and they are from chase. i went to chase bank and spoke to and he also could not tell me what the charges are and i was out of luck. there is almost 5000.00 in chargest that nobody can tell me what they are.', 'metadata': {'complaint_id': 9277041, 'product': 'Savings Account', 'chunk_index': 1, 'total_chunks': 2}, 'score': 0.9843641519546509}, {'chunk': 'note : grandpa sspacebarisbroke.facts : , calstatfor , .', 'metadata': {'complaint_id': 2757009, 'product': 'Credit Card', 'chunk_index': 0, 'total_chunks': 1}, 'score': 1.0}]",3,TF-IDF based retrieval - relevance varies by query specificity
+How do customers describe fraud on their accounts?,"Based on the retrieved complaint excerpts, here's what I found about 'How do customers describe fraud on their accounts?':
+
+
+Complaints by product category:
+- Credit Card: 3 relevant excerpts
+- Personal Loan: 1 relevant excerpts
+- Savings Account: 1 relevant excerpts
+
+
+Sample complaint excerpts:
+
+1. note : grandpa sspacebarisbroke.facts : , calstatfor , ....
+
+2. umer rights : 1. 15 u.s code 1642 2. 15 u.s code 1681m 3. 12 cfr 1002...","[{'chunk': 'note : grandpa sspacebarisbroke.facts : , calstatfor , .', 'metadata': {'complaint_id': 2757009, 'product': 'Credit Card', 'chunk_index': 0, 'total_chunks': 1}, 'score': 1.0}, {'chunk': 'umer rights : 1. 15 u.s code 1642 2. 15 u.s code 1681m 3. 12 cfr 1002', 'metadata': {'complaint_id': 5215829, 'product': 'Credit Card', 'chunk_index': 1, 'total_chunks': 2}, 'score': 1.0}]",3,TF-IDF based retrieval - relevance varies by query specificity
+What are common billing disputes?,"Based on the retrieved complaint excerpts, here's what I found about 'What are common billing disputes?':
+
+
+Complaints by product category:
+- Savings Account: 1 relevant excerpts
+- Credit Card: 4 relevant excerpts
+
+
+Sample complaint excerpts:
+
+1. c and they told me they had no idea what the charges are and they are from chase. i went to chase bank and spoke to and he also could not tell me what the charges are and i was out of luck. there is almost 5000.00 in chargest that nobody can tell me what they are....
+
+2. note : grandpa sspacebarisbroke.facts : , calstatfor , ....","[{'chunk': 'c and they told me they had no idea what the charges are and they are from chase. i went to chase bank and spoke to and he also could not tell me what the charges are and i was out of luck. there is almost 5000.00 in chargest that nobody can tell me what they are.', 'metadata': {'complaint_id': 9277041, 'product': 'Savings Account', 'chunk_index': 1, 'total_chunks': 2}, 'score': 0.9133095741271973}, {'chunk': 'note : grandpa sspacebarisbroke.facts : , calstatfor , .', 'metadata': {'complaint_id': 2757009, 'product': 'Credit Card', 'chunk_index': 0, 'total_chunks': 1}, 'score': 1.0}]",3,TF-IDF based retrieval - relevance varies by query specificity
+How do customers complain about customer service?,"Based on the retrieved complaint excerpts, here's what I found about 'How do customers complain about customer service?':
+
+
+Complaints by product category:
+- Savings Account: 2 relevant excerpts
+- Credit Card: 3 relevant excerpts
+
+
+Sample complaint excerpts:
+
+1. ank customer service phone number, i made a complaint to customer service agent about donation checks 330.00 , 330.00 being mishandled by note : when this call was placed to chase bank customer service. i asked the first chase bank customer service agent to stay on-phone-line and listen to conversat...
+
+2. e customer service? almost a wait of 9 minutes on the chat. is this what amex is bragging about jd power customer satisfaction award?...","[{'chunk': 'ank customer service phone number, i made a complaint to customer service agent about donation checks 330.00 , 330.00 being mishandled by note : when this call was placed to chase bank customer service. i asked the first chase bank customer service agent to stay on-phone-line and listen to conversation with second chase bank customer service agent , that i was to be transferred to . ironically, i was discriminated by second chase bank customer service agent about complaint, and was rudely hung-u', 'metadata': {'complaint_id': 12329254, 'product': 'Savings Account', 'chunk_index': 6, 'total_chunks': 17}, 'score': 0.7697851657867432}, {'chunk': 'e customer service? almost a wait of 9 minutes on the chat. is this what amex is bragging about jd power customer satisfaction award?', 'metadata': {'complaint_id': 2632452, 'product': 'Credit Card', 'chunk_index': 2, 'total_chunks': 3}, 'score': 0.7991114854812622}]",3,TF-IDF based retrieval - relevance varies by query specificity
+What issues do customers have with account closures?,"Based on the retrieved complaint excerpts, here's what I found about 'What issues do customers have with account closures?':
+
+
+Complaints by product category:
+- Credit Card: 2 relevant excerpts
+- Savings Account: 2 relevant excerpts
+- Money Transfer: 1 relevant excerpts
+
+
+Sample complaint excerpts:
+
+1. note : grandpa sspacebarisbroke.facts : , calstatfor , ....
+
+2. umer rights : 1. 15 u.s code 1642 2. 15 u.s code 1681m 3. 12 cfr 1002...","[{'chunk': 'note : grandpa sspacebarisbroke.facts : , calstatfor , .', 'metadata': {'complaint_id': 2757009, 'product': 'Credit Card', 'chunk_index': 0, 'total_chunks': 1}, 'score': 1.0}, {'chunk': 'umer rights : 1. 15 u.s code 1642 2. 15 u.s code 1681m 3. 12 cfr 1002', 'metadata': {'complaint_id': 5215829, 'product': 'Credit Card', 'chunk_index': 1, 'total_chunks': 2}, 'score': 1.0}]",3,TF-IDF based retrieval - relevance varies by query specificity
+How do customers describe unauthorized transactions?,"Based on the retrieved complaint excerpts, here's what I found about 'How do customers describe unauthorized transactions?':
+
+
+Complaints by product category:
+- Credit Card: 4 relevant excerpts
+- Savings Account: 1 relevant excerpts
+
+
+Sample complaint excerpts:
+
+1. note : grandpa sspacebarisbroke.facts : , calstatfor , ....
+
+2. umer rights : 1. 15 u.s code 1642 2. 15 u.s code 1681m 3. 12 cfr 1002...","[{'chunk': 'note : grandpa sspacebarisbroke.facts : , calstatfor , .', 'metadata': {'complaint_id': 2757009, 'product': 'Credit Card', 'chunk_index': 0, 'total_chunks': 1}, 'score': 1.0}, {'chunk': 'umer rights : 1. 15 u.s code 1642 2. 15 u.s code 1681m 3. 12 cfr 1002', 'metadata': {'complaint_id': 5215829, 'product': 'Credit Card', 'chunk_index': 1, 'total_chunks': 2}, 'score': 1.0}]",3,TF-IDF based retrieval - relevance varies by query specificity
+What are common complaints about fees and charges?,"Based on the retrieved complaint excerpts, here's what I found about 'What are common complaints about fees and charges?':
+
+
+Complaints by product category:
+- Savings Account: 1 relevant excerpts
+- Credit Card: 4 relevant excerpts
+
+
+Sample complaint excerpts:
+
+1. overdrafts fees and charges...
+
+2.  credit score. repeated and undeserved annual fees are unacceptable and demand immediate rectify....","[{'chunk': 'overdrafts fees and charges', 'metadata': {'complaint_id': 8339775, 'product': 'Savings Account', 'chunk_index': 0, 'total_chunks': 1}, 'score': 0.5665851831436157}, {'chunk': ' credit score. repeated and undeserved annual fees are unacceptable and demand immediate rectify.', 'metadata': {'complaint_id': 7628015, 'product': 'Credit Card', 'chunk_index': 3, 'total_chunks': 4}, 'score': 0.8564894199371338}]",3,TF-IDF based retrieval - relevance varies by query specificity

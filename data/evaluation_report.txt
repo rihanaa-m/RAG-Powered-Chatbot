@@ -1,0 +1,360 @@
+============================================================
+RAG PIPELINE EVALUATION REPORT
+============================================================
+
+Total Questions: 10
+Retrieval Method: TF-IDF + FAISS
+Top-K Retrieved: 5
+Embedding Dimension: 384
+
+
+============================================================
+Question 1: What are common complaints about credit cards?
+============================================================
+
+Quality Score: 3/5
+
+Generated Answer:
+Based on the retrieved complaint excerpts, here's what I found about 'What are common complaints about credit cards?':
+
+
+Complaints by product category:
+- Credit Card: 5 relevant excerpts
+
+
+Sample complaint excerpts:
+
+1. american express serve cards are prepaid cards treated as credit cards. in the meantime ruing credit worthiness while holding the consumers personal funds....
+
+2. note : grandpa sspacebarisbroke.facts : , calstatfor , ....
+
+Top Sources:
+
+  Source 1:
+    Product: Credit Card
+    Score: 0.6722
+    Chunk: american express serve cards are prepaid cards treated as credit cards. in the meantime ruing credit worthiness while holding the consumers personal funds....
+
+  Source 2:
+    Product: Credit Card
+    Score: 1.0000
+    Chunk: note : grandpa sspacebarisbroke.facts : , calstatfor , ....
+
+Comments: TF-IDF based retrieval - relevance varies by query specificity
+
+============================================================
+Question 2: How do customers feel about money transfer services?
+============================================================
+
+Quality Score: 3/5
+
+Generated Answer:
+Based on the retrieved complaint excerpts, here's what I found about 'How do customers feel about money transfer services?':
+
+
+Complaints by product category:
+- Credit Card: 4 relevant excerpts
+- Money Transfer: 1 relevant excerpts
+
+
+Sample complaint excerpts:
+
+1. note : grandpa sspacebarisbroke.facts : , calstatfor , ....
+
+2. umer rights : 1. 15 u.s code 1642 2. 15 u.s code 1681m 3. 12 cfr 1002...
+
+Top Sources:
+
+  Source 1:
+    Product: Credit Card
+    Score: 1.0000
+    Chunk: note : grandpa sspacebarisbroke.facts : , calstatfor , ....
+
+  Source 2:
+    Product: Credit Card
+    Score: 1.0000
+    Chunk: umer rights : 1. 15 u.s code 1642 2. 15 u.s code 1681m 3. 12 cfr 1002...
+
+Comments: TF-IDF based retrieval - relevance varies by query specificity
+
+============================================================
+Question 3: What issues do people report with savings accounts?
+============================================================
+
+Quality Score: 3/5
+
+Generated Answer:
+Based on the retrieved complaint excerpts, here's what I found about 'What issues do people report with savings accounts?':
+
+
+Complaints by product category:
+- Credit Card: 3 relevant excerpts
+- Savings Account: 2 relevant excerpts
+
+
+Sample complaint excerpts:
+
+1. note : grandpa sspacebarisbroke.facts : , calstatfor , ....
+
+2. umer rights : 1. 15 u.s code 1642 2. 15 u.s code 1681m 3. 12 cfr 1002...
+
+Top Sources:
+
+  Source 1:
+    Product: Credit Card
+    Score: 1.0000
+    Chunk: note : grandpa sspacebarisbroke.facts : , calstatfor , ....
+
+  Source 2:
+    Product: Credit Card
+    Score: 1.0000
+    Chunk: umer rights : 1. 15 u.s code 1642 2. 15 u.s code 1681m 3. 12 cfr 1002...
+
+Comments: TF-IDF based retrieval - relevance varies by query specificity
+
+============================================================
+Question 4: What are the main problems with personal loans?
+============================================================
+
+Quality Score: 3/5
+
+Generated Answer:
+Based on the retrieved complaint excerpts, here's what I found about 'What are the main problems with personal loans?':
+
+
+Complaints by product category:
+- Savings Account: 1 relevant excerpts
+- Credit Card: 4 relevant excerpts
+
+
+Sample complaint excerpts:
+
+1. c and they told me they had no idea what the charges are and they are from chase. i went to chase bank and spoke to and he also could not tell me what the charges are and i was out of luck. there is almost 5000.00 in chargest that nobody can tell me what they are....
+
+2. note : grandpa sspacebarisbroke.facts : , calstatfor , ....
+
+Top Sources:
+
+  Source 1:
+    Product: Savings Account
+    Score: 0.9844
+    Chunk: c and they told me they had no idea what the charges are and they are from chase. i went to chase bank and spoke to and he also could not tell me what the charges are and i was out of luck. there is a...
+
+  Source 2:
+    Product: Credit Card
+    Score: 1.0000
+    Chunk: note : grandpa sspacebarisbroke.facts : , calstatfor , ....
+
+Comments: TF-IDF based retrieval - relevance varies by query specificity
+
+============================================================
+Question 5: How do customers describe fraud on their accounts?
+============================================================
+
+Quality Score: 3/5
+
+Generated Answer:
+Based on the retrieved complaint excerpts, here's what I found about 'How do customers describe fraud on their accounts?':
+
+
+Complaints by product category:
+- Credit Card: 3 relevant excerpts
+- Personal Loan: 1 relevant excerpts
+- Savings Account: 1 relevant excerpts
+
+
+Sample complaint excerpts:
+
+1. note : grandpa sspacebarisbroke.facts : , calstatfor , ....
+
+2. umer rights : 1. 15 u.s code 1642 2. 15 u.s code 1681m 3. 12 cfr 1002...
+
+Top Sources:
+
+  Source 1:
+    Product: Credit Card
+    Score: 1.0000
+    Chunk: note : grandpa sspacebarisbroke.facts : , calstatfor , ....
+
+  Source 2:
+    Product: Credit Card
+    Score: 1.0000
+    Chunk: umer rights : 1. 15 u.s code 1642 2. 15 u.s code 1681m 3. 12 cfr 1002...
+
+Comments: TF-IDF based retrieval - relevance varies by query specificity
+
+============================================================
+Question 6: What are common billing disputes?
+============================================================
+
+Quality Score: 3/5
+
+Generated Answer:
+Based on the retrieved complaint excerpts, here's what I found about 'What are common billing disputes?':
+
+
+Complaints by product category:
+- Savings Account: 1 relevant excerpts
+- Credit Card: 4 relevant excerpts
+
+
+Sample complaint excerpts:
+
+1. c and they told me they had no idea what the charges are and they are from chase. i went to chase bank and spoke to and he also could not tell me what the charges are and i was out of luck. there is almost 5000.00 in chargest that nobody can tell me what they are....
+
+2. note : grandpa sspacebarisbroke.facts : , calstatfor , ....
+
+Top Sources:
+
+  Source 1:
+    Product: Savings Account
+    Score: 0.9133
+    Chunk: c and they told me they had no idea what the charges are and they are from chase. i went to chase bank and spoke to and he also could not tell me what the charges are and i was out of luck. there is a...
+
+  Source 2:
+    Product: Credit Card
+    Score: 1.0000
+    Chunk: note : grandpa sspacebarisbroke.facts : , calstatfor , ....
+
+Comments: TF-IDF based retrieval - relevance varies by query specificity
+
+============================================================
+Question 7: How do customers complain about customer service?
+============================================================
+
+Quality Score: 3/5
+
+Generated Answer:
+Based on the retrieved complaint excerpts, here's what I found about 'How do customers complain about customer service?':
+
+
+Complaints by product category:
+- Savings Account: 2 relevant excerpts
+- Credit Card: 3 relevant excerpts
+
+
+Sample complaint excerpts:
+
+1. ank customer service phone number, i made a complaint to customer service agent about donation checks 330.00 , 330.00 being mishandled by note : when this call was placed to chase bank customer service. i asked the first chase bank customer service agent to stay on-phone-line and listen to conversat...
+
+2. e customer service? almost a wait of 9 minutes on the chat. is this what amex is bragging about jd power customer satisfaction award?...
+
+Top Sources:
+
+  Source 1:
+    Product: Savings Account
+    Score: 0.7698
+    Chunk: ank customer service phone number, i made a complaint to customer service agent about donation checks 330.00 , 330.00 being mishandled by note : when this call was placed to chase bank customer servic...
+
+  Source 2:
+    Product: Credit Card
+    Score: 0.7991
+    Chunk: e customer service? almost a wait of 9 minutes on the chat. is this what amex is bragging about jd power customer satisfaction award?...
+
+Comments: TF-IDF based retrieval - relevance varies by query specificity
+
+============================================================
+Question 8: What issues do customers have with account closures?
+============================================================
+
+Quality Score: 3/5
+
+Generated Answer:
+Based on the retrieved complaint excerpts, here's what I found about 'What issues do customers have with account closures?':
+
+
+Complaints by product category:
+- Credit Card: 2 relevant excerpts
+- Savings Account: 2 relevant excerpts
+- Money Transfer: 1 relevant excerpts
+
+
+Sample complaint excerpts:
+
+1. note : grandpa sspacebarisbroke.facts : , calstatfor , ....
+
+2. umer rights : 1. 15 u.s code 1642 2. 15 u.s code 1681m 3. 12 cfr 1002...
+
+Top Sources:
+
+  Source 1:
+    Product: Credit Card
+    Score: 1.0000
+    Chunk: note : grandpa sspacebarisbroke.facts : , calstatfor , ....
+
+  Source 2:
+    Product: Credit Card
+    Score: 1.0000
+    Chunk: umer rights : 1. 15 u.s code 1642 2. 15 u.s code 1681m 3. 12 cfr 1002...
+
+Comments: TF-IDF based retrieval - relevance varies by query specificity
+
+============================================================
+Question 9: How do customers describe unauthorized transactions?
+============================================================
+
+Quality Score: 3/5
+
+Generated Answer:
+Based on the retrieved complaint excerpts, here's what I found about 'How do customers describe unauthorized transactions?':
+
+
+Complaints by product category:
+- Credit Card: 4 relevant excerpts
+- Savings Account: 1 relevant excerpts
+
+
+Sample complaint excerpts:
+
+1. note : grandpa sspacebarisbroke.facts : , calstatfor , ....
+
+2. umer rights : 1. 15 u.s code 1642 2. 15 u.s code 1681m 3. 12 cfr 1002...
+
+Top Sources:
+
+  Source 1:
+    Product: Credit Card
+    Score: 1.0000
+    Chunk: note : grandpa sspacebarisbroke.facts : , calstatfor , ....
+
+  Source 2:
+    Product: Credit Card
+    Score: 1.0000
+    Chunk: umer rights : 1. 15 u.s code 1642 2. 15 u.s code 1681m 3. 12 cfr 1002...
+
+Comments: TF-IDF based retrieval - relevance varies by query specificity
+
+============================================================
+Question 10: What are common complaints about fees and charges?
+============================================================
+
+Quality Score: 3/5
+
+Generated Answer:
+Based on the retrieved complaint excerpts, here's what I found about 'What are common complaints about fees and charges?':
+
+
+Complaints by product category:
+- Savings Account: 1 relevant excerpts
+- Credit Card: 4 relevant excerpts
+
+
+Sample complaint excerpts:
+
+1. overdrafts fees and charges...
+
+2.  credit score. repeated and undeserved annual fees are unacceptable and demand immediate rectify....
+
+Top Sources:
+
+  Source 1:
+    Product: Savings Account
+    Score: 0.5666
+    Chunk: overdrafts fees and charges...
+
+  Source 2:
+    Product: Credit Card
+    Score: 0.8565
+    Chunk:  credit score. repeated and undeserved annual fees are unacceptable and demand immediate rectify....
+
+Comments: TF-IDF based retrieval - relevance varies by query specificity
