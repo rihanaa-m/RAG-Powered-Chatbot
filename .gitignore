@@ -1,5 +1,6 @@
 # Large data files
 complaints.csv
+complaints.csv.zip
 data/filtered_complaints.csv
 
 # Python
